@@ -1,0 +1,18 @@
+{
+  "name": "BlastSim Pro \u2014 Blasting Simulator",
+  "short_name": "BlastSim Pro",
+  "description": "Offline Non-el bench blasting simulator with surface-only delays, unique delay check, manual hole drawing, and stock inventory.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0f14",
+  "theme_color": "#f59e0b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
